@@ -20,15 +20,15 @@ $\small\textcolor{#553F55}{\textsf{interacting.}}$
    
   </p>         
    <p align="center">
-   <a href="https://rentry.co/Thelastcard"><img src="https://readme-typing-svg.demolab.com?font=Segoe+Script&size=13&duration=1&pause=5000&color=D18371&center=true&vCenter=true&width=200&height=30&lines=rentry.co" alt="Typing SVG" /></a>
+   <a href="https://rentry.co/Thelastcard"><img src="https://readme-typing-svg.demolab.com?font=Segoe+Script&size=13&duration=1&pause=5000&color=9B0000&center=true&vCenter=true&width=200&height=30&lines=rentry.co" alt="Typing SVG" /></a>
 
    <div align="center">
  <br>
    <details>
-<summary> $\small\textcolor{#512E43}{\textsf{♡}}$ </summary>
+<summary> $\small\textcolor{#E30000}{\textsf{♡}}$ </summary>
 
-$\small\textcolor{#512E43}{\textsf{c+h freely all the time, i really}}$
-$\small\textcolor{#47242D}{\textsf{don't mind being featured on Pinterest}}$
+$\small\textcolor{#41281C}{\textsf{c+h freely all the time, i really}}$
+$\small\textcolor{#240000}{\textsf{don't mind being featured on Pinterest}}$
 
 <div align="center">
    
