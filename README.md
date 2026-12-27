@@ -10,9 +10,9 @@
 
    
  <br> $\small\textcolor{#492419}{\textsf{dni}}$
-$\small\textcolor{#6B150E}{\textsf{or}}$
-$\small\textcolor{#512E43}{\textsf{dniuf,}}$
-$\small\textcolor{#874D54}{\textsf{check}}$
+$\small\textcolor{#890705}{\textsf{or}}$
+$\small\textcolor{#D10000}{\textsf{dniuf,}}$
+$\small\textcolor{#DB3C16}{\textsf{check}}$
 $\small\textcolor{#D8B38C}{\textsf{the}}$
 $\small\textcolor{#D18371}{\textsf{rentry}}$
 $\small\textcolor{#C84862}{\textsf{before}}$
