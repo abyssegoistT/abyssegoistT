@@ -32,7 +32,10 @@ $\small\textcolor{#240000}{\textsf{don't mind being featured on Pinterest}}$
 
 <div align="center">
    
-https://github.com/user-attachments/assets/a7ce1595-4902-41a9-a7e7-e944f1982c35
+
+
+
+https://github.com/user-attachments/assets/535c26f3-cb65-48a5-bf81-f3f99e1e3bb5
 
 
 
