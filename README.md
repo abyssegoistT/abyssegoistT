@@ -15,8 +15,8 @@ $\small\textcolor{#D10000}{\textsf{dniuf,}}$
 $\small\textcolor{#DB3C16}{\textsf{check}}$
 $\small\textcolor{#E9734F}{\textsf{the}}$
 $\small\textcolor{#F6A583}{\textsf{rentry}}$
-$\small\textcolor{#FFC5A4}{\textsf{before}}$
-$\small\textcolor{#F6A683}{\textsf{interacting.}}$
+$\small\textcolor{#FDBD9C}{\textsf{before}}$
+$\small\textcolor{#FFC5A4}{\textsf{interacting.}}$
    
   </p>         
    <p align="center">
