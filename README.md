@@ -9,8 +9,8 @@
 <a 
 
    
- <br> $\small\textcolor{#421B1E}{\textsf{dni}}$
-$\small\textcolor{#47242D}{\textsf{or}}$
+ <br> $\small\textcolor{#492419}{\textsf{dni}}$
+$\small\textcolor{#6B150E}{\textsf{or}}$
 $\small\textcolor{#512E43}{\textsf{dniuf,}}$
 $\small\textcolor{#874D54}{\textsf{check}}$
 $\small\textcolor{#D8B38C}{\textsf{the}}$
